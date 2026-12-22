@@ -1,9 +1,6 @@
 ---
 share: true
 created: 2026-02-22T21:46
-updated: 2026-08-23T16:24
+updated: 2026-11-04T14:19
 ---
-dùng 
-```yaml
-blog_share: version
-```
+[Frontmatter](./index.md)

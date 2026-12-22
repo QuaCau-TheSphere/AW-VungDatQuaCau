@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-08-18T15:48
-updated: 2026-08-23T16:24
+updated: 2026-11-04T14:28
 ---
 
 ```js
@@ -17,11 +17,12 @@ description = case frontmatter.description {
     "$alias" -> frontmatter.aliases[0]
     _ -> frontmatter.description 
 }
-description = case frontmatter.ogTitle {
+ogTitle = case frontmatter.ogTitle {
     "$title", "", nil -> title
     _ -> frontmatter.ogTitle 
 }
 ```
+
 [Các thẻ meta có thể lấy dữ liệu được gán nhãn từ dataview inline](./Frontmatter/C%C3%A1c%20th%E1%BA%BB%20meta%20c%C3%B3%20th%E1%BB%83%20l%E1%BA%A5y%20d%E1%BB%AF%20li%E1%BB%87u%20%C4%91%C6%B0%E1%BB%A3c%20g%C3%A1n%20nh%C3%A3n%20t%E1%BB%AB%20dataview%20inline.md)
 
 | Vai trò                                                                                                            | Vị trí xuất hiện                                                    | Cách điều chỉnh | Nếu không điều chỉnh thì mặc định sẽ lấy giá trị từ | Sử dụng khi                                                                                                          |
@@ -34,3 +35,4 @@ description = case frontmatter.ogTitle {
 |                                                                                                                    | Search autocomplete, kết quả Google                                 | Không cần chỉnh | `alias`, `title`, filename                          |                                                                                                                      |
 | Tiêu đề lúc chia sẻ trên Facebook                                                                                  | Tiêu đề trong Open Graph (`meta property="og:title"`)               | `ogTitle`       | `title`, filename                                   |                                                                                                                      |
 
+[Frontmatter](./Frontmatter/index.md)

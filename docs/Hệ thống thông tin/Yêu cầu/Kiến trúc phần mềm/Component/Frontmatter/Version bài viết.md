@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-02-22T21:48
-updated: 2026-08-23T16:24
+updated: 2026-11-04T14:19
 ---
 MAJOR.MINOR.PATCH
 MAJOR = thay đổi cấu trúc h2
