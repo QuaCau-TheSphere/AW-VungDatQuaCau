@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2024-08-31T16:54
-updated: 2026-09-07T01:51
+updated: 2026-11-17T15:53
 aliases:
   - Google Drive, Syncthing, sync, Git
 ---
@@ -99,3 +99,48 @@ branch develop
 
 ### Tag
 ### Phụ
+```syncthing
+!obsidian-another-quick-switcher
+!various-complements
+!obsidian-auto-link-title
+!better-inline-fields
+!obsidian-editor-shortcuts
+!dataview
+!folder-notes
+!obsidian-front-matter-title-plugin
+!hledger-notes
+!image-captions
+!nldates-obsidian
+!templater-obsidian
+!update-time-on-edi
+!table-master
+
+// Backwards compatible
+!table-editor-obsidian
+
+Code
+Video
+cache
+_cache
+.trash
+.git
+node_modules
+(?d) desktop.ini
+workspace.json
+recent-files-obsidian
+obsidian-commits
+workspace-mobile.json
+home-tab/*
+.obsidian/plugins
+Xác thực đăng nhập
+
+// community-plugins.json
+// workspace-mobile.json: last opened files
+// app.json: mobile toolbar buttons
+// appearance.json: dark/light theme, enabled css snippets
+// backlink.json
+// file-recovery.json
+// graph.json
+// note-composer.json
+// page-preview.json
+```
