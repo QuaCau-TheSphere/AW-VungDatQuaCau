@@ -24,3 +24,5 @@ Cần một nơi tập trung để lưu id gần nhất. Khi tạo mới thì c�
 ### Xếp theo thứ tự tạo ra rồi gán id từ trên xuống dưới
 Có một bảng để chuyển đổi từ id sang thời gian tạo
 
+### Tên ghi chú chính là ID
+Cần có cách để thống nhất lịch sử hình thành của ghi chú ở tất cả các máy. Về cơ bản mỗi ghi chú là một kho git
