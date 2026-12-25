@@ -1,13 +1,13 @@
 ---
 created: 2025-05-20T22:53
-updated: 2026-12-22T20:26
+updated: 2026-12-23T20:55
 share: true
 ---
-[Thế mạnh không được đón nhận như kỳ vọng](../Th%E1%BA%BF%20m%E1%BA%A1nh%20kh%C3%B4ng%20%C4%91%C6%B0%E1%BB%A3c%20%C4%91%C3%B3n%20nh%E1%BA%ADn%20nh%C6%B0%20k%E1%BB%B3%20v%E1%BB%8Dng.md)
+[Thế mạnh không được đón nhận như kỳ vọng](../Truy%E1%BB%81n%20th%C3%B4ng/Th%E1%BA%BF%20m%E1%BA%A1nh%20kh%C3%B4ng%20%C4%91%C6%B0%E1%BB%A3c%20%C4%91%C3%B3n%20nh%E1%BA%ADn%20nh%C6%B0%20k%E1%BB%B3%20v%E1%BB%8Dng.md)
 
 | Đặc điểm điển hình →<br>Hình thức ↓ | Tự do | Được chiêm nghiệm, đào sâu | Không chiếm dụng thời gian |
 | ----------------------------------- | ----- | -------------------------- | -------------------------- |
-| Vào viện nghiên cứu                 | ❌    | ✔                          |                            |
+| Làm nghiên cứu viên                 | ❌    | ✔                          |                            |
 | Đi làm công ty                      | ❌    |                            |                            |
 | Kiếm nhà tài trợ doanh nghiệp       | ✔     |                            |                            |
 | Kiếm quỹ nghiên cứu                 | ✔     |                            |                            |
@@ -18,9 +18,15 @@ share: true
 | Quảng cáo                           | ✔     |                            | ✔                          |
 
 ## Khó khăn trong việc kiếm việc 
-### Vào viện nghiên cứu
-Chưa tìm được viện nào mà có định hướng nghiên cứu Nhật muốn làm lâu dài
-Một phần là vì phụ thuộc vào xu hướng của nhà nước. Nhà nước hiện nay thì đề cao AI
+### Làm nghiên cứu viên
+Chưa tìm được nơi nào muốn đặt hàng đề tài Nhật muốn làm lâu dài.
+
+Nhiều viện nghiên cứu phụ thuộc vào chính sách của nhà nước, mà nhà nước hiện nay thì đề cao AI. Công ty thì chỉ muốn kiếm được nhiều tiền hơn.
+
+Nghiên cứu để hiểu, để biết những điều mình cần biết, để biết phải hành động thế nào và xử lý những xung đột ra sao trong quá trình tháo gỡ những rào cản khiến mọi người không quan tâm đủ tới nhau, và để giúp những người cũng đang mơ hồ cũng đạt được điều đó, chứ không phải để đạt KPI công bố, nên không thấy phải chịu áp lực công bố làm gì, nhất là trong bối cảnh tình hình xuất bản ngày càng khó.
+
+Có lẽ phù hợp với việc viết báo, thuyết trình hoặc tư vấn hơn?
+Nó mang tính tư biện hơn là sử dụng phương pháp cụ thể. Có thể có phỏng vấn, điền dã để có chất liệu phong phú, nhưng không có nhiều lý thuyết được trích dẫn
 
 ### Đi làm công ty
 Chưa tìm được công ty nào Nhật muốn làm 
